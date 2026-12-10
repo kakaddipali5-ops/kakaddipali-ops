@@ -16,21 +16,15 @@ I am passionate about Data Analytics and transforming raw data into meaningful b
 - Data Visualization
 - Statistics
 
-📊 My Projects
+📊 My Project
 
-1. HR Attrition Analysis
-
-- HR Data Analysis
-- Excel Dashboard
-- Power BI Dashboard
-
-2. Retail Sales Analysis
+1. Retail Sales Analysis
 
 - Data Cleaning
 - SQL Queries
 - Sales Dashboard
 
-3. Customer Churn Prediction
+2. Customer Churn Prediction
 
 - Data Cleaning
 - Exploratory Data Analysis
